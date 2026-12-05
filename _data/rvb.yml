@@ -13,6 +13,9 @@
 - naam: Camille 
   img: 
   functie: bestuurslid
+- naam: Corneel
+  img: 
+  functie: bestuurslid
 - naam: Danika
   img: 
   functie: bestuurslid
@@ -23,9 +26,6 @@
   img: "assets/images/rvb/ellen.jpeg"
   functie: bestuurslid
 - naam: Katrien
-  img: 
-  functie: bestuurslid
-- naam: Korneel
   img: 
   functie: bestuurslid
 - naam: Pieter
