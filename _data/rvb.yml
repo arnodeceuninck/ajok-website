@@ -1,28 +1,36 @@
+- naam: Erin
+  img: "assets/images/rvb/erin.jpeg"
+  functie: voorzitter
+- naam: Jasmine
+  img: "assets/images/rvb/jasmine.jpeg"
+  functie: voorzitter
 - naam: Leen
   img: "assets/images/rvb/leen.jpeg"
   functie: voorzitter
-- naam: Erin
-  img: "assets/images/rvb/erin.jpeg"
-  functie: voorzitter & team finance
-- naam: Jasmine
-  img: "assets/images/rvb/jasmine.jpeg"
-  functie: voorzitter & team promo
-- naam: Ellen
-  img: "assets/images/rvb/ellen.jpeg"
-  functie: ondersteuning
-- naam: Janice
-  img: "assets/images/rvb/janice.jpeg"
-  functie: inschrijvingen jongeren
-- naam: Pieter
-  img: "assets/images/rvb/pieter.jpeg"
-  functie: team finance 
 - naam: Astrid
   img: "assets/images/rvb/astrid.jpeg"
-  functie:  inschrijvingen vrijwilligers
-- naam: Elke
-  img: "assets/images/rvb/elke.jpeg"
-  functie: inschrijvingen jongeren  
+  functie: bestuurslid
 - naam: Camille 
   img: 
-  functie: werving vrijwilligers
-  
+  functie: bestuurslid
+- naam: Danika
+  img: 
+  functie: bestuurslid
+- naam: Elke
+  img: "assets/images/rvb/elke.jpeg"
+  functie: bestuurslid
+- naam: Ellen
+  img: "assets/images/rvb/ellen.jpeg"
+  functie: bestuurslid
+- naam: Katrien
+  img: 
+  functie: bestuurslid
+- naam: Korneel
+  img: 
+  functie: bestuurslid
+- naam: Pieter
+  img: "assets/images/rvb/pieter.jpeg"
+  functie: bestuurslid
+- naam: Shauni
+  img: 
+  functie: bestuurslid
