@@ -8,16 +8,16 @@
   img: "assets/images/rvb/leen.jpeg"
   functie: voorzitter
 - naam: Astrid
-  img: "assets/images/rvb/astrid.jpeg"
+  img: "assets/images/rvb/astrid.png"
   functie: bestuurslid
 - naam: Camille 
-  img: 
+  img: "assets/images/rvb/camille.png"
   functie: bestuurslid
 - naam: Corneel
-  img: 
+  img: "assets/images/rvb/corneel.png"
   functie: bestuurslid
 - naam: Danika
-  img: 
+  img: "assets/images/rvb/danika.jpg"
   functie: bestuurslid
 - naam: Elke
   img: "assets/images/rvb/elke.jpeg"
@@ -32,5 +32,5 @@
   img: "assets/images/rvb/pieter.jpeg"
   functie: bestuurslid
 - naam: Shauni
-  img: 
+  img: "assets/images/rvb/shauni.png"
   functie: bestuurslid
