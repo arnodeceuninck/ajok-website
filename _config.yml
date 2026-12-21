@@ -53,7 +53,7 @@ url: "https://ajokvzw.be" # the base hostname & protocol for your site, e.g. htt
 #   - vendor/ruby/
 
 exclude:
-  - kerstrun-api/
+  - archive/
   - Gemfile
   - Gemfile.lock
   - node_modules/
