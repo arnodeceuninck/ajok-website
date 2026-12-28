@@ -1,6 +1,6 @@
 - name: Inschrijven vrijwilligers paaskamp
   id: vrijwilligers_pasen
-  link: 
+  link: https://forms.gle/ZEf8osoRAi1BSv6b8
 - name: Inschrijven vrijwilligers zomer
   id: vrijwilligers_zomer
   link: 
@@ -15,7 +15,7 @@
   link: 
 - name: Inschrijven paaskamp jongeren
   id: kamp_pasen
-  link:
+  link: https://forms.gle/B4gaVaTHchVhjwfh7
 - name: Inschrijven fietskamp jongeren
   id: kamp_fiets
   link: 
